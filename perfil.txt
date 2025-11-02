@@ -1,0 +1,3 @@
+& "C:/Users/Diego/OneDrive/Documentos/Universidad/Programacion Basica/Semana13/.venv/Scripts/python.exe" "c:/Users/Diego/OneDrive/Documentos/Universidad/Programacion Basica/Semana13/78.py"
+& "C:/Users/Diego/OneDrive/Documentos/Universidad/Programacion Basica/Semana13/.venv/Scripts/python.exe" "c:/Users/Diego/OneDrive/Documentos/Universidad/Programacion Basica/Semana13/80.py"
+& "C:/Users/Diego/OneDrive/Documentos/Universidad/Programacion Basica/Semana13/.venv/Scripts/python.exe" "c:/Users/Diego/OneDrive/Documentos/Universidad/Programacion Basica/Semana13/81.py"
